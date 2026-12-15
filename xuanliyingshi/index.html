@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绚丽影视在线观看_高清影视资源免费看_绚丽影视频道</title>
+<meta name="description" content="绚丽影视在线观看提供高清影视资源在线观看服务，覆盖电影、剧集、纪录片与综艺，片库丰富、播放流畅，随时随地畅享绚丽影视精彩内容。">
+<meta name="keywords" content="绚丽影视在线观看,高清影视资源,在线观影,绚丽影视频道">
+<meta property="og:title" content="绚丽影视在线观看_高清影视资源免费看_绚丽影视频道">
+<meta property="og:description" content="绚丽影视在线观看提供高清影视资源在线观看服务，覆盖电影、剧集、纪录片与综艺，片库丰富、播放流畅。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3fa8;
+  --brand-2:#8a5cf6;
+  --brand-soft:#efe9ff;
+  --accent:#f2a63b;
+  --ink:#1d1a2b;
+  --ink-2:#4a4560;
+  --muted:#7b7592;
+  --line:#e3dff0;
+  --bg:#faf9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(91,63,168,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.3px}
+h1{font-size:clamp(1.8rem,4.2vw,3rem)}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:1.12rem}
+p{color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-soft);padding:.28rem .8rem;border-radius:999px;font-weight:600;
+}
+.skip-link{position:absolute;left:-9999px}
+.skip-link:focus{left:12px;top:12px;background:#fff;padding:.6rem 1rem;border-radius:10px;z-index:99}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+
+/* ---------- 顶部导航 ---------- */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,249,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;height:68px;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;color:var(--brand);letter-spacing:1px;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:.35rem;align-items:center}
+.nav-links a{
+  padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  border:none;cursor:pointer;font:inherit;font-weight:600;
+  padding:.55rem 1.15rem;border-radius:999px;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-1px);box-shadow:0 8px 18px rgba(138,92,246,.32)}
+.btn-ghost{background:var(--brand-soft);color:var(--brand)}
+.btn-ghost:hover{background:#e3d9ff}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:40px;cursor:pointer;flex-direction:column;justify-content:center;
+  align-items:center;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#2a1e52 0%,#5b3fa8 55%,#8a5cf6 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.4rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;
+  background:radial-gradient(circle,rgba(242,166,59,.34),transparent 66%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:2;
+}
+.hero h1{color:#fff;margin:.9rem 0 1rem}
+.hero h1 em{font-style:normal;color:#ffd483}
+.hero p{color:#ded7f7;font-size:1.02rem;max-width:34rem}
+.hero .eyebrow{background:rgba(255,255,255,.14);color:#ffe0a8}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.5rem 0 1.9rem}
+.hero-tags span{
+  font-size:.84rem;padding:.32rem .82rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.28);color:#efeaff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-cta .btn-primary{background:var(--accent);color:#2b1d05}
+.hero-cta .btn-primary:hover{background:#ffc063;box-shadow:0 10px 24px rgba(242,166,59,.35)}
+.hero-cta .btn-outline{background:transparent;border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.hero-cta .btn-outline:hover{background:rgba(255,255,255,.14)}
+.hero-visual{
+  display:grid;grid-template-columns:1fr 1fr;gap:.9rem;
+}
+.poster{
+  border-radius:14px;overflow:hidden;background:#332a5c;box-shadow:0 14px 30px rgba(0,0,0,.28);
+  transition:transform .35s ease, box-shadow .35s ease;
+}
+.poster img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.poster:hover{transform:translateY(-6px);box-shadow:0 20px 38px rgba(0,0,0,.38)}
+.poster:nth-child(2){transform:translateY(1.4rem)}
+.poster:nth-child(2):hover{transform:translateY(.4rem)}
+.poster:nth-child(3){transform:translateY(-.6rem)}
+.poster:nth-child(3):hover{transform:translateY(-1.2rem)}
+.poster:nth-child(4){transform:translateY(.8rem)}
+.poster:nth-child(4):hover{transform:translateY(-.2rem)}
+
+/* ---------- 数据条 ---------- */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);font-weight:800}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(3rem,6vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2.1rem}
+.sec-head h2{margin:.7rem 0 .7rem}
+.sec-head p{font-size:.98rem}
+
+/* ---------- 片库筛选 ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{margin-left:auto;position:relative}
+.search-wrap input{
+  font:inherit;font-size:.92rem;padding:.5rem .9rem .5rem 2.2rem;
+  border:1px solid var(--line);border-radius:999px;width:15rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(138,92,246,.16)}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-52%);
+  color:var(--muted);font-size:1.05rem;
+}
+.film-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.film-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);transition:.28s;display:flex;flex-direction:column;
+}
+.film-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6cbff}
+.film-thumb{position:relative;overflow:hidden;background:#ede9fa}
+.film-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s}
+.film-card:hover .film-thumb img{transform:scale(1.06)}
+.film-badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(29,26,43,.78);color:#fff;
+  font-size:.72rem;padding:.16rem .55rem;border-radius:6px;backdrop-filter:blur(4px);
+}
+.film-body{padding:.95rem 1rem 1.1rem;flex:1;display:flex;flex-direction:column;gap:.45rem}
+.film-body h3{font-size:1rem}
+.film-body p{font-size:.85rem;color:var(--muted);line-height:1.6}
+.film-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.4rem;
+}
+.like-btn{
+  border:none;background:var(--brand-soft);color:var(--brand);cursor:pointer;
+  font:inherit;font-size:.8rem;padding:.24rem .66rem;border-radius:999px;font-weight:600;
+  transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.like-btn:hover{background:#e3d9ff}
+.like-btn.liked{background:var(--accent);color:#3a2500}
+.empty-tip{
+  display:none;grid-column:1/-1;text-align:center;padding:2.6rem 1rem;
+  color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- 内容解析 ---------- */
+.insight{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.insight-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.6rem;align-items:center}
+.insight-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.insight-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.insight h2{margin:.7rem 0 1rem}
+.insight p{margin-bottom:.95rem;font-size:.97rem}
+.mark-list{display:grid;gap:.8rem;margin-top:1.2rem}
+.mark-list li{
+  display:flex;gap:.8rem;align-items:flex-start;
+  padding:.85rem 1rem;background:var(--brand-soft);border-radius:12px;
+}
+.mark-list li b{color:var(--brand);flex:none}
+.mark-list li span{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- 榜单 ---------- */
+.rank-wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.rank-col{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem}
+.rank-col h3{margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem}
+.rank-col h3::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--accent)}
+.rank-item{
+  display:flex;align-items:center;gap:.85rem;padding:.66rem 0;
+  border-bottom:1px dashed var(--line);font-size:.94rem;
+}
+.rank-item:last-child{border-bottom:none}
+.rank-no{
+  width:24px;height:24px;flex:none;border-radius:8px;display:grid;place-items:center;
+  font-size:.78rem;font-weight:700;background:var(--brand-soft);color:var(--brand);
+}
+.rank-item:nth-child(2) .rank-no{background:#ffe9c2;color:#8a5500}
+.rank-item:nth-child(3) .rank-no{background:#e5defc;color:#4a2e9e}
+.rank-item span.name{flex:1}
+.rank-item span.score{color:var(--muted);font-size:.82rem}
+
+/* ---------- 特色 ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.feature-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.4rem;transition:.28s;
+}
+.feature-card:hover{border-color:#d6cbff;box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature-ic{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;
+  font-size:1.3rem;margin-bottom:.95rem;
+}
+.feature-card h3{margin-bottom:.5rem}
+.feature-card p{font-size:.9rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq{background:#fff;border-top:1px solid var(--line)}
+.faq-list{max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;background:var(--bg)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font:inherit;
+  font-weight:600;color:var(--ink);padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{transition:transform .28s;color:var(--brand);font-size:1.15rem;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.15rem 1.05rem;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- 订阅 / CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#31245f,#5b3fa8 62%,#8a5cf6);
+  color:#fff;border-radius:22px;padding:clamp(2rem,4.5vw,3.2rem);
+  display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.7rem}
+.cta-band p{color:#ddd5f8;font-size:.96rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.3rem}
+.sub-form input{
+  flex:1;min-width:12rem;font:inherit;font-size:.92rem;padding:.62rem 1rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;
+}
+.sub-form input::placeholder{color:#c6bcee}
+.sub-form input:focus{outline:none;border-color:#ffd483;background:rgba(255,255,255,.2)}
+.sub-form button{background:var(--accent);color:#2b1d05}
+.sub-form button:hover{background:#ffc063}
+.form-msg{font-size:.86rem;color:#ffe0a8;margin-top:.7rem;min-height:1.2em}
+.cta-side{display:grid;gap:.7rem}
+.cta-side div{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:12px;padding:.75rem .95rem;font-size:.88rem;color:#efeaff;
+}
+
+/* ---------- 页脚 ---------- */
+.footer{background:#17142a;color:#b9b2d2;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.footer p{color:#9a92b8;font-size:.88rem}
+.footer li{margin-bottom:.5rem;font-size:.88rem}
+.footer a{color:#b9b2d2;transition:.2s}
+.footer a:hover{color:#ffd483}
+.footer .logo{color:#fff;margin-bottom:.8rem}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8b83a8;
+}
+
+/* ---------- 回到顶部 & Toast ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;cursor:pointer;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 22px rgba(91,63,168,.36);opacity:0;pointer-events:none;
+  transition:.3s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d1a2b;color:#fff;padding:.66rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  box-shadow:0 12px 28px rgba(0,0,0,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:460px}
+  .film-grid{grid-template-columns:repeat(3,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .insight-grid{grid-template-columns:1fr;gap:1.8rem}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav-links{display:none;position:absolute;left:0;right:0;top:68px;background:#fff;
+    flex-direction:column;align-items:stretch;padding:.8rem 1rem 1.1rem;gap:.2rem;
+    border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(29,26,43,.08)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .burger{display:flex}
+}
+@media (max-width:768px){
+  .film-grid{grid-template-columns:repeat(2,1fr)}
+  .rank-wrap{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%}
+  .hero-visual{max-width:100%}
+  .btn{padding:.5rem .9rem;font-size:.9rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .film-grid{grid-template-columns:1fr}
+  .hero-cta{flex-direction:column;align-items:stretch}
+  .hero-cta .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要内容</a>
+
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>绚丽影视在线观看</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#library">片库精选</a>
+      <a href="#insight">观影解析</a>
+      <a href="#rank">热播榜单</a>
+      <a href="#feature">平台特色</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅更新</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享</button>
+      <button class="btn btn-primary" id="startBtn" type="button">立即观影</button>
+      <button class="burger" id="burger" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">绚丽影视 · 高清在线</span>
+        <h1 id="hero-title">绚丽影视在线观看，<em>精彩随时开场</em></h1>
+        <p>绚丽影视在线观看汇集电影、剧集、纪录片与综艺四大片库，采用流畅播放与智能推荐，为影迷打造一个专注内容本身的在线观影空间。无论是深夜独享一部文艺片，还是周末与家人一起追热门剧集，绚丽影视在线观看都能给出稳稳的体验。</p>
+        <div class="hero-tags">
+          <span>高清画质</span><span>多端同步</span><span>智能推荐</span><span>无广告干扰</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入片库</a>
+          <a class="btn btn-outline" href="#insight">了解观影方式</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="绚丽影视热门海报">
+        <figure class="poster"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="绚丽影视在线观看热门电影海报场景" loading="lazy"></figure>
+        <figure class="poster"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="绚丽影视频道剧集片场光影画面" loading="lazy"></figure>
+        <figure class="poster"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=600&q=70" alt="绚丽影视在线观看影院座椅与银幕" loading="lazy"></figure>
+        <figure class="poster"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="绚丽影视纪录片自然影像海报" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="container stats-grid">
+      <div class="stat"><b>8600+</b><span>在线影视资源</span></div>
+      <div class="stat"><b>4K</b><span>超清画质可选</span></div>
+      <div class="stat"><b>12</b><span>细分主题频道</span></div>
+      <div class="stat"><b>24h</b><span>全天候稳定播放</span></div>
+    </div>
+  </div>
+
+  <section id="library" aria-labelledby="library-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">片库精选</span>
+        <h2 id="library-title">绚丽影视在线观看片库，按心情挑一部</h2>
+        <p>片库以主题和类型双维度组织，支持关键词筛选与标签切换。你可以用搜索框直接定位片名，也可以点击下方标签，快速找到符合当下心情的绚丽影视内容。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="片库筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="movie" type="button">电影</button>
+        <button class="chip" data-filter="series" type="button">剧集</button>
+        <button class="chip" data-filter="doc" type="button">纪录片</button>
+        <button class="chip" data-filter="show" type="button">综艺</button>
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="搜索片名或关键词" aria-label="搜索绚丽影视片库">
+        </div>
+      </div>
+
+      <div class="film-grid" id="filmGrid">
+        <article class="film-card" data-cat="movie" data-key="星河来信 电影 科幻 温情">
+          <div class="film-thumb"><span class="film-badge">电影 · 科幻</span>
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=70" alt="绚丽影视在线观看科幻电影《星河来信》星空画面" loading="lazy"></div>
+          <div class="film-body">
+            <h3>星河来信</h3>
+            <p>一封跨越光年的家书，串起两代宇航员的孤独与牵挂，画面通透，情感克制。</p>
+            <div class="film-meta"><span>2026 · 4K</span>
+              <button class="like-btn" type="button" data-likes="128" aria-pressed="false">♡ <span>128</span></button></div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="series" data-key="长街灯火 剧集 都市 群像">
+          <div class="film-thumb"><span class="film-badge">剧集 · 都市</span>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="绚丽影视频道都市剧集《长街灯火》夜景街景" loading="lazy"></div>
+          <div class="film-body">
+            <h3>长街灯火</h3>
+            <p>六个普通家庭、一条老街的十年变迁，把城市生活的细枝末节讲得温暖又真实。</p>
+            <div class="film-meta"><span>36 集 · 全季</span>
+              <button class="like-btn" type="button" data-likes="342" aria-pressed="false">♡ <span>342</span></button></div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="doc" data-key="山海之间 纪录片 自然 人文">
+          <div class="film-thumb"><span class="film-badge">纪录片 · 自然</span>
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="绚丽影视纪录片《山海之间》高山云海自然风光" loading="lazy"></div>
+          <div class="film-body">
+            <h3>山海之间</h3>
+            <p>跟随镜头走过海岸线与高原，记录四季更迭里的生灵与人间烟火。</p>
+            <div class="film-meta"><span>8 集 · 4K</span>
+              <button class="like-btn" type="button" data-likes="97" aria-pressed="false">♡ <span>97</span></button></div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="show" data-key="周末开麦 综艺 音乐 现场">
+          <div class="film-thumb"><span class="film-badge">综艺 · 音乐</span>
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="绚丽影视频道音乐综艺《周末开麦》舞台灯光" loading="lazy"></div>
+          <div class="film-body">
+            <h3>周末开麦</h3>
+            <p>没有修音的现场，只有真实的嗓音。每周五晚，和音乐人一起把周末唱亮。</p>
+            <div class="film-meta"><span>每周五更新</span>
+              <button class="like-btn" type="button" data-likes="215" aria-pressed="false">♡ <span>215</span></button></div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="movie" data-key="潮汐之外 电影 文艺 剧情">
+          <div class="film-thumb"><span class="film-badge">电影 · 文艺</span>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="绚丽影视在线观看文艺电影《潮汐之外》海边落日画面" loading="lazy"></div>
+          <div class="film-body">
+            <h3>潮汐之外</h3>
+            <p>小城摄影师与出海渔人的一段夏日相遇，镜头干净，留白充足。</p>
+            <div class="film-meta"><span>2026 · 高清</span>
+              <button class="like-btn" type="button" data-likes="76" aria-pressed="false">♡ <span>76</span></button></div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="series" data-key="雾中档案 剧集 悬疑 推理">
+          <div class="film-thumb"><span class="film-badge">剧集 · 悬疑</span>
+            <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=700&q=70" alt="绚丽影视频道悬疑剧集《雾中档案》雾气弥漫街道" loading="lazy"></div>
+          <div class="film-body">
+            <h3>雾中档案</h3>
+            <p>一份被遗忘的旧卷宗，把年轻档案员拖进了二十年前的谜团，节奏紧凑。</p>
+            <div class="film-meta"><span>24 集 · 已完结</span>
+              <button class="like-btn" type="button" data-likes="408" aria-pressed="false">♡ <span>408</span></button></div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="doc" data-key="手艺守夜人 纪录片 人文 手作">
+          <div class="film-thumb"><span class="film-badge">纪录片 · 人文</span>
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="绚丽影视纪录片《手艺守夜人》匠人手作细节" loading="lazy"></div>
+          <div class="film-body">
+            <h3>手艺守夜人</h3>
+            <p>走访十二位仍在坚持的匠人，记录器物背后的时间与耐心。</p>
+            <div class="film-meta"><span>12 集 · 高清</span>
+              <button class="like-btn" type="button" data-likes="63" aria-pressed="false">♡ <span>63</span></button></div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="show" data-key="厨房奇遇 综艺 美食 生活">
+          <div class="film-thumb"><span class="film-badge">综艺 · 美食</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="绚丽影视频道美食综艺《厨房奇遇》家常菜场景" loading="lazy"></div>
+          <div class="film-body">
+            <h3>厨房奇遇</h3>
+            <p>明星与素人主厨同台做菜，用一日三餐聊家庭、故乡和生活。</p>
+            <div class="film-meta"><span>每周三更新</span>
+              <button class="like-btn" type="button" data-likes="181" aria-pressed="false">♡ <span>181</span></button></div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip">没有找到相关影片，换个关键词试试看。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" class="insight" aria-labelledby="insight-title">
+    <div class="container insight-grid">
+      <div class="insight-img">
+        <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=900&q=70" alt="绚丽影视在线观看家庭客厅大屏观影场景" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">观影解析</span>
+        <h2 id="insight-title">绚丽影视在线观看，为什么值得长期使用</h2>
+        <p>在线观影的核心从来不只是片源数量，而是打开就播、播放不卡、想看的内容被恰当地推荐出来。绚丽影视在线观看围绕这三点做了不少工作：播放器针对网络波动做了自适应码率，片库详情页补充了剧情简介、看点与相关推荐，主题频道也会按季节与节日轮换编排。</p>
+        <p>对于习惯多设备切换的用户，绚丽影视在线观看支持观看进度同步，在电脑上看到一半的剧集，回到家可以在电视上接着看。收藏夹与观看历史各自独立，不会互相打扰。</p>
+        <ul class="mark-list">
+          <li><b>清晰分类</b><span>电影、剧集、纪录片、综艺四大片库，再按题材细分为十二个主题频道，找片路径清晰。</span></li>
+          <li><b>播放稳定</b><span>自适应码率与多线路切换，网络波动时自动降档，避免长时间缓冲。</span></li>
+          <li><b>推荐克制</b><span>推荐基于类型偏好与观看历史，不追逐短期热点，减少无效点击。</span></li>
+          <li><b>内容说明详尽</b><span>每部作品提供简介、看点、适合人群与相近推荐，省去反复试片的时间。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank" aria-labelledby="rank-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">热播榜单</span>
+        <h2 id="rank-title">绚丽影视在线观看本周热播榜</h2>
+        <p>榜单依据播放完成率与收藏增量的综合表现生成，每周一更新，仅供参考，不构成任何评价结论。</p>
+      </div>
+      <div class="rank-wrap">
+        <div class="rank-col">
+          <h3>电影口碑榜</h3>
+          <div class="rank-item"><span class="rank-no">1</span><span class="name">星河来信</span><span class="score">完成率 86%</span></div>
+          <div class="rank-item"><span class="rank-no">2</span><span class="name">潮汐之外</span><span class="score">完成率 82%</span></div>
+          <div class="rank-item"><span class="rank-no">3</span><span class="name">夜航灯塔</span><span class="score">完成率 79%</span></div>
+          <div class="rank-item"><span class="rank-no">4</span><span class="name">纸上故城</span><span class="score">完成率 75%</span></div>
+          <div class="rank-item"><span class="rank-no">5</span><span class="name">雨落无声</span><span class="score">完成率 71%</span></div>
+        </div>
+        <div class="rank-col">
+          <h3>剧集追更榜</h3>
+          <div class="rank-item"><span class="rank-no">1</span><span class="name">雾中档案</span><span class="score">追更 4.2 万</span></div>
+          <div class="rank-item"><span class="rank-no">2</span><span class="name">长街灯火</span><span class="score">追更 3.8 万</span></div>
+          <div class="rank-item"><span class="rank-no">3</span><span class="name">春山慢慢</span><span class="score">追更 3.1 万</span></div>
+          <div class="rank-item"><span class="rank-no">4</span><span class="name">十七号楼</span><span class="score">追更 2.6 万</span></div>
+          <div class="rank-item"><span class="rank-no">5</span><span class="name">时间的褶</span><span class="score">追更 2.2 万</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature" aria-labelledby="feature-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">平台特色</span>
+        <h2 id="feature-title">绚丽影视在线观看的四项基础服务</h2>
+        <p>把可预期的小事做好，观影体验自然就顺了。以下是绚丽影视在线观看在日常生活中最常被用到的四项能力。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-ic" aria-hidden="true">▶</div>
+          <h3>即点即播</h3>
+          <p>详情页一键进入播放，跳过冗长跳转，常见片源首次加载时间保持在舒适区间内。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ic" aria-hidden="true">◎</div>
+          <h3>主题片单</h3>
+          <p>按季节、节气与生活场景编排片单，比如雨天适合的慢电影，或通勤路上的短剧集。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ic" aria-hidden="true">⌂</div>
+          <h3>家庭共享</h3>
+          <p>同一账号可建立多个独立观看档案，孩子与长辈各自拥有合适的推荐与历史记录。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ic" aria-hidden="true">♡</div>
+          <h3>收藏与提醒</h3>
+          <p>把想看的作品加入收藏，更新时收到提醒，避免错过连载剧集的新一集。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ic" aria-hidden="true">✎</div>
+          <h3>观影笔记</h3>
+          <p>在进度条旁记录一句感受，回看时能找到当时的心境，适合纪录片与文艺片爱好者。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ic" aria-hidden="true">◈</div>
+          <h3>画质可选</h3>
+          <p>从流畅到 4K 共四档画质，根据网络与设备自行选择，旅行途中也不耽误看完一集。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于绚丽影视在线观看的问答</h2>
+        <p>整理了几个新用户最常问到的问题，点击标题展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">绚丽影视在线观看需要注册账号吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>浏览片库与查看简介无需注册。若希望保存观看进度、建立收藏夹或使用多档案功能，注册一个账号即可，整个过程只需填写基础信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在手机上观看会消耗很多流量吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>播放器提供四档画质，出门在外建议选择流畅或高清档位，并可在设置中开启仅在 Wi-Fi 环境下自动播放下一集，减少流量消耗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有时候推荐的内容看起来不相关？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>推荐会综合近期观看记录与收藏行为，若刚更换了兴趣类型，系统需要几次观看才能调整方向。你也可以在作品详情页调整偏好标签，帮助推荐更贴近喜好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放卡顿时可以先做什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先切换播放线路，再将画质下调一档。若问题持续，可清理浏览器缓存或换用其他浏览器尝试，多数卡顿会随之缓解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何第一时间知道剧集更新？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在剧集详情页点击收藏，即可在更新时收到站内提醒。订阅下方的更新通知邮件，也能在每周收到一次片库上新摘要。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="sub-title">订阅绚丽影视频库更新摘要</h2>
+          <p>每周一封邮件，汇总新上线的电影、剧集与纪录片，附上简短看点，方便你提前安排周末的观影计划。我们不发送与内容无关的推广信息，随时可以退订。</p>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn" type="submit">订阅更新</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+        <div class="cta-side">
+          <div>片库上新 · 每周一汇总</div>
+          <div>主题片单 · 按季更新</div>
+          <div>观看技巧 · 不定期分享</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="dot" aria-hidden="true"></span>绚丽影视在线观看</div>
+        <p>专注内容本身的在线观影空间，覆盖电影、剧集、纪录片与综艺。绚丽影视在线观看希望让每一次打开都值得。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#insight">观影解析</a></li>
+          <li><a href="#rank">热播榜单</a></li>
+          <li><a href="#feature">平台特色</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题频道</h3>
+        <ul>
+          <li><a href="#library">电影频道</a></li>
+          <li><a href="#library">剧集频道</a></li>
+          <li><a href="#library">纪录片频道</a></li>
+          <li><a href="#library">综艺频道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 绚丽影视在线观看 · 内容仅供页面演示</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 片库筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.film-card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var textOk = !q || key.indexOf(q) !== -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var numEl = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      numEl.textContent = n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 分享 / 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制，可分享给朋友');
+      }).catch(function(){
+        toast('分享链接：' + url);
+      });
+    }else{
+      toast('分享链接：' + url);
+    }
+  });
+
+  document.getElementById('startBtn').addEventListener('click', function(){
+    document.getElementById('library').scrollIntoView({behavior:'smooth'});
+    toast('已进入绚丽影视片库');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    var msg = document.getElementById('formMsg');
+    var val = (input.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      msg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      input.focus();
+      return;
+    }
+    msg.textContent = '订阅成功，更新摘要将发送至 ' + val;
+    input.value = '';
+    toast('订阅成功，每周一收信');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始状态 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "绚丽影视在线观看",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "绚丽影视在线观看提供高清电影、剧集、纪录片与综艺的在线观影服务。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "绚丽影视在线观看",
+      "description": "专注内容本身的在线观影品牌，覆盖电影、剧集、纪录片与综艺四大片库。",
+      "logo": "https://example.com/logo.png",
+      "url": "https://example.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "绚丽影视在线观看需要注册账号吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "浏览片库与查看简介无需注册；保存观看进度、建立收藏夹与多档案功能需要注册账号。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在手机上观看会消耗很多流量吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "播放器提供四档画质，出门在外建议选择流畅或高清档位，并开启仅在 Wi-Fi 下自动播放下一集。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何第一时间知道剧集更新？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在剧集详情页点击收藏即可收到站内更新提醒，也可订阅每周更新的邮件摘要。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
